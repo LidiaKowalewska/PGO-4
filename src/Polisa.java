@@ -131,7 +131,7 @@ public class Polisa {
     @Override
     public boolean equals(Object o) {
         Polisa toCheck = (Polisa) o;
-        if (this.numerPolisy == toCheck.getNumerPolisy())
+        if (this.numerPolisy.equals(toCheck.getNumerPolisy()))
             return true;
         else
             return false;
